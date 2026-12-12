@@ -1,0 +1,6 @@
+{
+  "name": "GeoTSP Explorer",
+  "description": "Simulasi interaktif Exhaustive Search Travelling Salesperson Problem (TSP) pada OpenStreetMap dengan input koordinat manual, kalkulasi jarak real-time, statistik waktu eksekusi, dan grafik perbandingan performa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
